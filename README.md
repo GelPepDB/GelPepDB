@@ -3,7 +3,7 @@ GelPepDB is a comprehensive database and analysis platform developed for the inv
 
 ## Database contents
 - **37,083** peptide records
-- **1,085** representative protein references
+- **1,083** representative protein references
 - **8** gelatin-based materials
 - **10** species and hybrid varieties
 
